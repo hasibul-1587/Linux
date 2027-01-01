@@ -2,11 +2,11 @@
 
 ## Student Information
 
-**Name:** Hasibul Joy
+**Name:** Hasibul Hasan
 
 **Module:** Linux Basics
 
-**Date:** January 2027
+**Date:** 01 January 2027
 
 ---
 
@@ -18,9 +18,9 @@ The objective of this lab was to learn and practice fundamental Linux commands u
 
 # Environment
 
-- Operating System: Ubuntu Linux
+- Operating System: Kali Linux
 - Terminal: Bash
-- Practice Platform: Local Machine / Virtual Machine
+- Practice Platform: Virtual Machine
 
 ---
 
